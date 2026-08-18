@@ -1,3 +1,5 @@
+
+
 # Football Data Warehouse
 
 ## Overview
@@ -66,8 +68,8 @@ USER_AGENT= # your user agent
 
 You can get your user agent by visiting [this](https://www.whatismybrowser.com/detect/what-is-my-user-agent) website.
 
-Your user agent is read into the `src/extractors/settings.py` file from which it is fed to the `transfermarkt` scraper
-in the `src/extractors/transfermarkt.py` file.
+Your user agent is read into the `foothouse/extractors/settings.py` file from which it is fed to the `transfermarkt` scraper
+in the `foothouse/extractors/transfermarkt.py` file.
 
 ### AWS Configuation
 
